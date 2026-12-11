@@ -1,5 +1,3 @@
-> **Connection test:** Temporary fork created to test GitHub MCP integration (safe to delete).
-
 # Your Voice, Your Video
 
 Give the agent **one MP3 of your voice and one idea**. CloneVoice makes the narrator. VideoExpress makes the silent shots. Videosly brings both into one editable, captioned video. You can ask for a different shot, caption style or music track in the same project, then request an MP4.
